@@ -1,0 +1,10 @@
+tensorflow-cpu
+streamlit
+streamlit-option-menu
+numpy
+Pillow
+pandas
+plotly
+matplotlib
+seaborn
+scikit-learn
